@@ -1,16 +1,38 @@
-## Hi there 👋
+Hi, I'm Ashutosh Singh Patel 👋
 
-<!--
-**patelashu450-web/patelashu450-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student at GL Bajaj Institute of Technology and Management.
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🌱 Currently learning Java.
+- 📚 Practicing Data Structures & Algorithms.
+- 💡 Interested in Software Development.
+- 🛠️ Exploring Web Development.
+- 🎯 Looking for Software Development Internship opportunities.
+
+💻 Technical Skills
+
+- Languages: Java, C++
+- Core Concepts: OOP, DSA (Learning)
+- Tools: Git, GitHub
+- Web Development: Learning
+
+🎯 My Goals
+
+- Improve Java programming.
+- Solve DSA problems regularly.
+- Build practical projects.
+- Become internship-ready.
+
+📂 My Projects
+
+- C++ Summer Assignment
+- More Java projects coming soon!
+
+🤝 Connect With Me
+
+- LinkedIn: "My LinkedIn Profile" (https://www.linkedin.com/in/ashutosh-singh-patel-23b24b425/)
+
+⭐ Thanks for visiting my profile!
